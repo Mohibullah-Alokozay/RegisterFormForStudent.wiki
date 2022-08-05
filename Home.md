@@ -1,0 +1,3 @@
+## Welcome to my Speed Reader Project wiki, This is the best wiki ever!
+
+More to come soon.............
